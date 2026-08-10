@@ -1,1 +1,27 @@
-Welcome to the Qoresence wiki!
+# Qoresence Wiki
+
+**Local observation-plane engine** for streamers and gamers: HDMI/OBS frames + DualSense HID + situation model → Retina Deck, native monitor, Foundry clips, optional ClutchBot.
+
+## Start here
+
+| Page | Contents |
+|------|----------|
+| [What-is-Qoresence](What-is-Qoresence) | Mission, planes, non-goals |
+| [Novel-Stack](Novel-Stack) | Architecture that differentiates the project |
+| [Operator-Runbook](Operator-Runbook) | Daily Pattern B pilot (Qoresence owns card) |
+| [Capture-Ownership](Capture-Ownership) | Qoresence owns card (recommended) vs legacy VCam |
+| [Retina-Deck-and-Monitor](Retina-Deck-and-Monitor) | Glasses: Lens, Theater, LIVE, FrameHub monitor |
+| [Controller-Video-Sync](Controller-Video-Sync) | InputRing + IVC |
+| [Two-Speed-ClutchBot](Two-Speed-ClutchBot) | Fast video+input; OCR referee |
+| [Roadmap](Roadmap) | Shipped + next |
+| [MCP-Glass](MCP-Glass) | **New:** universal MCP adapter for any AI (Cursor/Claude) via AgentGlass |
+| [FAQ](FAQ) | Common failures |
+
+## Repo links
+
+- [README](https://github.com/ConWan30/Qoresence#readme)
+- [Source docs/](https://github.com/ConWan30/Qoresence/tree/main/docs)
+- [GitHub Pages](https://conwan30.github.io/Qoresence/)
+- [Discussions](https://github.com/ConWan30/Qoresence/discussions)
+
+Wiki source is also mirrored under `docs/wiki/` in the main repository so it survives wiki disable/re-enable.
