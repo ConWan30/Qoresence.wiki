@@ -1,6 +1,6 @@
 # Qoresence Wiki
 
-**Local observation-plane engine** for streamers and gamers: HDMI/OBS frames + DualSense HID + situation model → Retina Deck, native monitor, Foundry clips, ClutchBot, and now **AgentGlass / MCP** for any AI agent.
+**Gaming Streaming Observatory Engine** — local-first, one clock, many glasses. HDMI/OBS frames + DualSense HID + situation model → Retina Deck, native monitor, Foundry clips, ClutchBot, and now **AgentGlass / MCP** for any AI agent. The capture card is the brain; everything else is a glass.
 
 ## Start here
 
@@ -12,13 +12,15 @@
 | [Capture-Ownership](Capture-Ownership) | Qoresence owns card (recommended) vs legacy VCam |
 | [Retina-Deck-and-Monitor](Retina-Deck-and-Monitor) | Glasses: Lens, Theater, LIVE, Mobile Glass, FrameHub monitor |
 | [Mobile-Glass](Mobile-Glass) | Phone view of the same FrameHub session (WebRTC / MJPEG, QR on Theater) |
-| [Title-Presence](Title-Presence) | Optical title lock; on with `--play`; observation plane only |
+| [Native-Glass](Native-Glass) | Android cinema APK — `/live.jpg`, PiP, clutch HUD (view only) |
+| [Title-Presence](Title-Presence) | Optical title lock; on with `--play`; observation plane only; profile pin persisted |
 | [Retina-Monitor](Retina-Monitor) | Native OpenCV monitor window |
 | [Controller-Video-Sync](Controller-Video-Sync) | InputRing + IVC |
-| [Two-Speed-ClutchBot](Two-Speed-ClutchBot) | Fast video+input; OCR referee |
-| [A2A-ClutchBot](A2A-ClutchBot) | Gemini↔DeepSeek chat agent |
+| [Two-Speed-ClutchBot](Two-Speed-ClutchBot) | Fast video+input; OCR referee; local HUD digit lock (fail-closed) |
+| [A2A-ClutchBot](A2A-ClutchBot) | Gemini↔DeepSeek chat agent; 25s cooldown, env-tunable |
 | [Agent-Glass](Agent-Glass) | **Spectator API: HTTP/WS** |
 | [MCP-Glass](MCP-Glass) | **MCP adapter for Cursor/Claude** |
+| [Retina-Stem](Retina-Stem) | Situation-directed program; not OBS |
 | [Streamr](Streamr) | Experimental DePIN publishing |
 
 ## Repo links
